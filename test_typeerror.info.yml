@@ -1,0 +1,5 @@
+name: Test TypeError
+type: module
+description: 'Test module for triggering TypeError exceptions'
+core_version_requirement: ^11
+package: Testing

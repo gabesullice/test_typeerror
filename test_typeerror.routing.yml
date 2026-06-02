@@ -1,0 +1,7 @@
+test_typeerror.trigger:
+  path: '/test/typeerror'
+  defaults:
+    _controller: '\Drupal\test_typeerror\Controller\TypeErrorController::trigger'
+    _title: 'Trigger TypeError'
+  requirements:
+    _permission: 'access content'
